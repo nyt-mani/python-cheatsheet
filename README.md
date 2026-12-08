@@ -1,4 +1,4 @@
-# Python Cheatsheet
+## Python Cheatsheet
 
 ### A practical, GitHub-ready reference for Python 3
 
